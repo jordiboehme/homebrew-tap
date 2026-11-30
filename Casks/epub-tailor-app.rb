@@ -1,14 +1,14 @@
 cask "epub-tailor-app" do
-  version "0.12.0"
+  version "0.12.1"
 
   on_arm do
-    sha256 "c7e5efad88a4943e1afdb1ca1e8875d6f53d9c621c0e1013574f75ef6d30a7ff"
+    sha256 "67f380cb657f968264609268616b613a4c481c365317b6c4f241832fca7af484"
 
     url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/EPUB-Tailor-v#{version}-macos-arm64.dmg"
   end
 
   on_intel do
-    sha256 "c601269c5065083f6ce7f81d3890844ef79256748a6cb45807215e843f96d7b7"
+    sha256 "5d1a5a461f9d127db3f1c3ea1c49ac90b0b14db4b042e8fc6f14a7c4f1d21893"
 
     url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/EPUB-Tailor-v#{version}-macos-intel.dmg"
   end

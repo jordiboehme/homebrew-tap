@@ -2,29 +2,29 @@ class EpubTailor < Formula
   desc "Clean, fix and tailor EPUB books to fit your e-reader"
   homepage "https://github.com/jordiboehme/epub-tailor"
   license "MIT"
-  version "0.12.0"
+  version "0.12.1"
 
   on_macos do
     on_arm do
       url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/epub-tailor-v#{version}-macos-arm64.tar.gz"
-      sha256 "18cc22c584dd7012d74fc30c0a6e4d345f46fa921a5dae74ecd9a4ebac41cf7b"
+      sha256 "5fd015af96799ddddc9017addba1b318b41004a1b187b90fe6a7a3b8051a3aa3"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/epub-tailor-v#{version}-macos-intel.tar.gz"
-      sha256 "6c57b5e9b592513355c2b4c4dc5d6b71f8a80c961333886c96149eeaa6754d5e"
+      sha256 "fbb1d077ccebe8d6a378a8606bdcefec043dae5c75a527e91bd8e984149c3763"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/epub-tailor-v#{version}-linux-arm64.tar.gz"
-      sha256 "75569128941deb0a3ab65f0e9294fc0fd25f130382a72fcad9ef6307d20d48ae"
+      sha256 "dd80e3950d3c0145313cc6c44ba1f8830da80a7a4dbf2912e111cd09b9e9ac38"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/epub-tailor/releases/download/v#{version}/epub-tailor-v#{version}-linux-amd64.tar.gz"
-      sha256 "c0c1be82da1a7be2dfd8ac56cbb02d652a25eca376b2ab0f594664f868b04a57"
+      sha256 "f3cd1ea146816a8a2ed479b2ba2a4f2988a2c6304bb78b073d206670353bf0ed"
     end
   end
 
