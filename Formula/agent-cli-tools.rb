@@ -2,17 +2,17 @@ class AgentCliTools < Formula
   desc "The missing CLI commands for agent harnesses"
   homepage "https://github.com/jordiboehme/agent-cli-tools"
   license "MIT"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
       url "https://github.com/jordiboehme/agent-cli-tools/releases/download/v#{version}/agent-cli-tools-v#{version}-macos-arm64.tar.gz"
-      sha256 "ccd965a2fb2cde5e1a246bb896e6bcaf2b0b2382ee1a040486630e3ce5bbd5de"
+      sha256 "4588d03da1af90c37cc4cfd51bc5f9e69b4b7a4e317a6b82601896f7902b0e4e"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/agent-cli-tools/releases/download/v#{version}/agent-cli-tools-v#{version}-macos-intel.tar.gz"
-      sha256 "47a0570b497f6924167b776a1bf07ade2e158003ee7d9ab9ac7c520324908807"
+      sha256 "f7f3031f65f2cd3d72a996b31046bf4fef84066aa49e85165e422e2144600026"
     end
   end
 
