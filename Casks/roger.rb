@@ -1,6 +1,6 @@
 cask "roger" do
-  version "0.27.2"
-  sha256 "e7ab11c5a279384725c54f7ae6cdbb19232f368f1ac5b75445a3e4146fbea2ff"
+  version "0.27.3"
+  sha256 "e26cf0414d5a6e1d62f1185e35a306174039c83bd8ce7a46afc1705bcf0f4391"
 
   url "https://github.com/jordiboehme/roger/releases/download/v#{version}/Roger-#{version}.dmg"
   name "Roger"
