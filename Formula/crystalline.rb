@@ -2,29 +2,29 @@ class Crystalline < Formula
   desc "Local-first knowledge management for humans and AI agents"
   homepage "https://github.com/jordiboehme/crystalline"
   license "MPL-2.0"
-  version "0.39.0"
+  version "0.40.0"
 
   on_macos do
     on_arm do
       url "https://github.com/jordiboehme/crystalline/releases/download/v#{version}/crystalline-v#{version}-macos-arm64.tar.gz"
-      sha256 "192ff0a8c77b5fd55e337cd420f3bba0196e4a8f43930ba62e750d726effa228"
+      sha256 "7340dfab8bbacff6278b054b90bf055079925933519334b8cde6e4faaa293a14"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/crystalline/releases/download/v#{version}/crystalline-v#{version}-macos-intel.tar.gz"
-      sha256 "3429dd84c7682aa9cfb8c086327fa9eb64e1595f8bdadf721efe8e83cc64ee39"
+      sha256 "f929d05f4efbd41d26c2f7b465d04d071a31fcf87f64910264d7cb19c3c9604e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/jordiboehme/crystalline/releases/download/v#{version}/crystalline-v#{version}-linux-amd64.tar.gz"
-      sha256 "2d2b6259c4f7792a769ed2b56c89200a27cb912ee1bbaa97b0b95b6ef6b14256"
+      sha256 "0e7001cf203b10512182c6398c82cb3bd8649f95a963d421454d6ed5b0dd566a"
     end
 
     on_arm do
       url "https://github.com/jordiboehme/crystalline/releases/download/v#{version}/crystalline-v#{version}-linux-arm64.tar.gz"
-      sha256 "fd3074fd10d6de26dea3b6b8ba73fb5372ba1554f5d1fa0c374735e0d996f939"
+      sha256 "9053aadf68d5ae0b7a42f9b6311b30a746582a550a78c7f3b021685981016c91"
     end
   end
 
