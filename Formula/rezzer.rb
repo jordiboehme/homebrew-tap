@@ -2,29 +2,29 @@ class Rezzer < Formula
   desc "Turns files into knowledge for AI agents"
   homepage "https://github.com/jordiboehme/rezzer"
   license "MPL-2.0"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/jordiboehme/rezzer/releases/download/v#{version}/rezzer-v#{version}-macos-arm64.tar.gz"
-      sha256 "d51f296e812e114042c8be9c6c59b6edfc65cd235cc912f48ddb644fdbbe9e50"
+      sha256 "1e3642cc3c62c422532cfb81fa5f80076c4419a259685f2b161be2f6dfb0449e"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/rezzer/releases/download/v#{version}/rezzer-v#{version}-macos-intel.tar.gz"
-      sha256 "06209b0e79e90413ef29c751faf21e8fbf74715675cbbcfdd1330f325778298a"
+      sha256 "115dad955d33523227a9ad98afe821405866a7233dd5962ec59aba190a82db4a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jordiboehme/rezzer/releases/download/v#{version}/rezzer-v#{version}-linux-arm64.tar.gz"
-      sha256 "6f0bd709566bc2fbd0616bb1eba9f41fd84bcc19756dfb834a9e1d92341f5231"
+      sha256 "a15d3750e669672d6621e5af45e4882fb515bfd95e651e4ed49c134d9308954f"
     end
 
     on_intel do
       url "https://github.com/jordiboehme/rezzer/releases/download/v#{version}/rezzer-v#{version}-linux-amd64.tar.gz"
-      sha256 "f1dac2890fa2935f75b0cd5d0ed13d116d98ad5986f02c036bed576b4bd000a4"
+      sha256 "312bef0968c81ab5b5b12296254c27f7b1e755a8ee4f6a8d56e51b7cb6fd22fc"
     end
   end
 
