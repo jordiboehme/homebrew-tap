@@ -1,8 +1,8 @@
 class Notedown < Formula
   desc "Turn Supernote handwritten notes into Markdown"
   homepage "https://github.com/jordiboehme/notedown"
-  url "https://github.com/jordiboehme/notedown/releases/download/v0.2.1/notedown-v0.2.1-macos.tar.gz"
-  sha256 "b7fff7e1bd8fe7e7046143226ea4b0a7e6bd7ef017f15778764a2f8304e38eeb"
+  url "https://github.com/jordiboehme/notedown/releases/download/v0.2.2/notedown-v0.2.2-macos.tar.gz"
+  sha256 "c9e11578ad1823c8586f9834d7909b7cb4725c7f4f2587e9a312dc06d9bf6d0e"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
