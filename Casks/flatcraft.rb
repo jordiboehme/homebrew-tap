@@ -1,6 +1,6 @@
 cask "flatcraft" do
-  version "0.3.1"
-  sha256 "ed2d8625b8d526962d4d5437eab7a8023dadc7ae05b58395dc03ea6177100026"
+  version "0.4.0"
+  sha256 "6d24b61a6800b783ea5dca5963313e4eddc51778a925914019b0d96b7867e575"
 
   url "https://github.com/jordiboehme/flatcraft/releases/download/v#{version}/FlatCraft-macos-universal.dmg"
   name "FlatCraft"
