@@ -1,6 +1,6 @@
 cask "notedown-app" do
-  version "0.3.0"
-  sha256 "dee16cf9eff3b215c6f0e7d6cf50c4407a72444129afa15187d7f1832c9c0ad0"
+  version "0.3.1"
+  sha256 "c654abcc21642712aada3d650d5b8e262a5e126061a72eee5ba20084265e966d"
 
   url "https://github.com/jordiboehme/notedown/releases/download/v#{version}/notedown-app-v#{version}-macos.dmg"
   name "Notedown"
